@@ -1,0 +1,124 @@
+body {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.1)),url("/file_000000009f408210a05c541024e278bf.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.navbar h2 {
+  color: gold;
+}
+
+.navbar button {
+  padding: 20px;
+  
+  color: white;
+  border-radius: 10px;
+  background-color: #B22;
+  border: none;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  background-color: #2B21189E;
+  color: white;
+  align-items: center;
+  padding: 10px;
+  border-radius: 10px
+}
+
+.nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  text-decoration: none;
+  color: white;
+  gap: 50px;
+}
+
+a {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  text-decoration: none;
+  color: white;
+  
+}
+
+.heder {
+  width: 60%;
+  padding: 30px;
+  align-items: center;
+  font-size: 20px;
+}
+
+.heder button {
+  background-color: #2B21189E;
+  color: white;
+  border-color: gold;
+  padding: 15px;
+  border-radius: 20px;
+}
+
+
+span {
+  color: gold;
+}
+
+.head h3 {
+  color: gold;
+}
+
+.head h1 span {
+  color: red;
+}
+
+.head {
+  text-align: center;
+  font-size: 20px;
+}
+
+.card {
+  width: 30%;
+}
+
+.card img {
+  width: 100%;
+  object-fit: cover;
+}
+
+
+@media (max-width: 768px) {
+  
+  .navbar {
+    flex-direction: column;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .nav {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .heder {
+    width: 90%;
+    padding: 15px;
+    font-size: 16px;
+  }
+
+  .card {
+    width: 90%;
+    margin: 10px auto;
+  }
+  .imgs {
+    grid-template-columns: repeat(2,1fr);
+    gap: 5px;
+  }
+}

@@ -1,0 +1,1 @@
+export function isValidEmail(email) { const pattern = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/; return email.trim().match(pattern) !== null; }
